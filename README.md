@@ -47,3 +47,7 @@ dsh plugin --profile web add github:molonglite/dsh-neko-memory-starmap
 ## License
 
 MIT
+
+## 注意
+
+这个插件用的许愿式编程，我也不知道会不会有什么大问题，建议装上的时候检查一下会不会有什么大问题（）
