@@ -1,0 +1,3 @@
+- insert:
+    - id: memory-graph
+      name: 'dsh-memory-graph'

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "记忆星图",
+    "description": "把 neko-memory 的记忆库画成一张 3D 星图：一条记忆一颗星，连线的理由点开就能看。只读记忆库，删掉插件不影响记忆。",
+    "detail": "docs/DETAIL.md"
+  }
+}

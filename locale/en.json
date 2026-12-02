@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Memory star map",
+    "description": "Draws the neko-memory database as a 3D star map: one star per memory, and every link shows why the two are connected. Read-only; removing this plugin leaves memory untouched.",
+    "detail": "docs/DETAIL.md"
+  }
+}
