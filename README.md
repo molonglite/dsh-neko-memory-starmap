@@ -8,7 +8,7 @@
 
 **这是只读插件。** 它只打开 `memory.db` 读，不写、不 import 记忆插件的代码、不挂钩子。删掉它，记忆一条都不会少；反过来，记忆插件不装它也能完全正常工作。
 
-它不「绑定」某个特定版本的 neko-memory——只要目标库有 `soul / user / project / fact / lesson / topic / rules` 这几张表和 `status` 列，就能画。**缺列不会崩**：查询用 `select *`，外加一律给默认值，所以指着上游原版 neko-memory 的库也能跑，只是少几类连线。
+它不「绑定」某个特定版本的 neko-memory——只要目标库有 `soul / user / project / fact / lesson / topic / rules` 这几张表和 `status` 列，就能画。**缺列不会崩**：查询用 `select *`，外加一律给默认值，所以指着别的版本或旧版记忆插件的库也能跑，只是少几类连线。
 
 ## 数据来源（三种，按优先级）
 
